@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         WhatsApp - Orange Técnicos
+// @name         WhatsApp
 // @namespace    http://tampermonkey.net/
 // @version      1.0
 // @description  Adiciona botão de WhatsApp aos dados do cliente
