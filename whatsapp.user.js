@@ -4,8 +4,8 @@
 // @version      1.0
 // @description  Adiciona botão de WhatsApp aos dados do cliente
 // @match        https://polar-tecnicos.orange.es/DetalleOrden*
-// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/whatsapp-orange.user.js
-// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/whatsapp-orange.user.js
+// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/whatsapp.user.js
+// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/whatsapp.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
