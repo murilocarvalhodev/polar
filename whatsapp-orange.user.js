@@ -1,3 +1,5 @@
+alert("Script carregado pelo GitHub!");
+
 (function () {
   "use strict";
   // ========================================
