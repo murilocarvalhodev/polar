@@ -1,9 +1,11 @@
 // ==UserScript==
-// @name         Orange - Custom CSS
+// @name         DetalleOrden Custom CSS
 // @namespace    http://tampermonkey.net/
 // @version      1.0
-// @description  Personalização visual da interface Orange
+// @description  Personalização visual da página de detalhes da ordem
 // @match        https://polar-tecnicos.orange.es/DetalleOrden*
+// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-orange.user.js
+// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-orange.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
