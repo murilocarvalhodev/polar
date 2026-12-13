@@ -1,15 +1,3 @@
-// ==UserScript==
-// @name         WhatsApp - Orange Técnicos
-// @namespace    http://tampermonkey.net/
-// @version      1.1
-// @description  Adiciona botão de WhatsApp aos dados do cliente
-// @match        https://polar-tecnicos.orange.es/DetalleOrden*
-// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/whatsapp-orange.user.js
-// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/whatsapp-orange.user.js
-// @grant        none
-// @run-at       document-idle
-// ==/UserScript==
-
 (function () {
   "use strict";
   // ========================================
