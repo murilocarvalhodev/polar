@@ -1,11 +1,11 @@
 // ==UserScript==
-// @name         DetalleOrden Custom CSS
+// @name         Polar - Custom CSS OT
 // @namespace    http://tampermonkey.net/
 // @version      1.0
 // @description  Personalização visual da página de detalhes da ordem
 // @match        https://polar-tecnicos.orange.es/DetalleOrden*
-// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-orange.user.js
-// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-orange.user.js
+// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-ot.user.js
+// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-ot.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
