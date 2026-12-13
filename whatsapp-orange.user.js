@@ -10,8 +10,6 @@
 // @run-at       document-idle
 // ==/UserScript==
 
-alert("Script carregado pelo GitHub!");
-
 (function () {
   "use strict";
   // ========================================
