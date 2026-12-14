@@ -28,7 +28,7 @@
         }
 
         body {
-            background-color: #0d0d0d;
+            background-color: #1a1a1a;
         }
 
         footer {
