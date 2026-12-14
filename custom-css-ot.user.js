@@ -69,7 +69,7 @@
             border: 1px solid #333;
         }
 
-        // Modal - Service data
+        /* Modal - Service data */
         .modal-header {
             border-bottom: 1px solid #333;
         }
