@@ -21,7 +21,7 @@
         }
 
         body {
-            background-color: #0d0d0d;
+            background-color: #1a1a1a;
         }
 
         hr {
@@ -49,12 +49,16 @@
             color: #fff !important;
         }
 
+        #ordenes-list .dv-no-ots > img {
+            filter: grayscale(1);
+        }
+
         .list-group-item {
             border: 1px solid #333;
         }
 
         .list-group-item.citada {
-            background: #1a1a1a !important;
+            background: #262626 !important;
         }
 
         .checkbox label::after, .irs-grid-text, .nav-pills > li.active > a:focus, .nav-pills > li.active > a:hover, .nav-tabs > li.active > a:focus, .nav-tabs > li.active > a:hover, .tab-content, a.label-default:focus, a.label-default:hover, a.list-group-item, a.list-group-item:focus, a.list-group-item:hover {
