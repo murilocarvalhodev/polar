@@ -15,7 +15,12 @@
 
   // CSS personalizado
   const css = `
-        /* Personalização geral */
+        @media (max-width: 991px) {
+            .bottom-btns.bg {
+            background-color: #262626;
+            }
+        }
+
         hr {
             border-top: 1px solid #333;
         }
