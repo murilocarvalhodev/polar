@@ -27,7 +27,7 @@
         }
 
         body {
-            background-color: #0d0d0d;
+            background-color: #1a1a1a;
         }
 
         hr {
@@ -52,7 +52,7 @@
 
         .st-panel__cont {
             border: 1px solid #333;
-            background: #1a1a1a;
+            background: #262626;
         }
 
         .btn-whatsapp { 
@@ -67,6 +67,32 @@
         .list-group-item {
             background-color: #262626;
             border: 1px solid #333;
+        }
+
+        // Modal - Service data
+        .modal-header {
+            border-bottom: 1px solid #333;
+        }
+
+        .close, .close:focus, .close:hover {
+            color: #fff;
+            text-shadow: none;
+        }
+
+        .modal-content, .modal-body {
+            background-color: #1a1a1a;
+        }
+
+        .modal-content {
+            color: #fff;
+        }
+
+        .card, .form-wrap.form-builder .frmb li {
+            background-color: #262626;
+        }
+
+        .modal-footer {
+            border-top: 1px solid #333;
         }
      `;
 

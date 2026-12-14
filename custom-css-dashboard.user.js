@@ -16,14 +16,6 @@
   // CSS personalizado
   const css = `
         /* Personalização geral */
-        .full-loader-modal::before, .full-loader::before {
-            background-color: #333;
-        }
-
-        body {
-            background-color: #1a1a1a;
-        }
-
         hr {
             border-top: 1px solid #333;
         }
