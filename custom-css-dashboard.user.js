@@ -37,6 +37,10 @@
             background: #333;
         }
 
+        #section-tabs {
+            background: #333;
+        }
+
         #section-tabs, .st-crumbs, .st-header, .st-subheader {
             border-bottom: 1px solid #333;
         }
