@@ -30,6 +30,7 @@
 
         .st-header {
             background: #262626 !important;
+            border-bottom: 1px solid #333;
         }
 
         .st-crumbs, .st-subheader {
