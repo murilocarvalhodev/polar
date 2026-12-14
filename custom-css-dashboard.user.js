@@ -21,6 +21,11 @@
             }
         }
 
+        .tricky-dv {
+            background-color: rgba(0,0,0,.75);
+            backdrop-filter: blur(1rem);
+        }
+
         hr {
             border-top: 1px solid #333;
         }
