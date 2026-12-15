@@ -1,11 +1,11 @@
 // ==UserScript==
-// @name         Polar - Custom CSS Dashboard
+// @name         Polar - Custom CSS
 // @namespace    http://tampermonkey.net/
 // @version      1.0
-// @description  Personalização visual da página dashboard
+// @description  Personalização visual do Polar
 // @match        https://polar-tecnicos.orange.es/Dashboard*
-// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-dashboard.user.js
-// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/custom-css-dashboard.user.js
+// @updateURL    https://raw.githubusercontent.com/murilocarvalhodev/polar/main/polar-global.user.js
+// @downloadURL  https://raw.githubusercontent.com/murilocarvalhodev/polar/main/polar-global.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
@@ -16,9 +16,25 @@
   // CSS personalizado
   const css = `
         @media (max-width: 991px) {
-            .bottom-btns.bg {
+            .bottom-btns, .bottom-btns.bg {
             background-color: #262626;
             }
+
+            .bottom-btns {
+                transition: none;
+            }
+        }
+
+        .full-loader-modal::before, .full-loader::before {
+            background-color: #333;
+        }
+
+        body {
+            background-color: #1a1a1a;
+        }
+
+        footer {
+            display: none;
         }
 
         .tricky-dv {
